@@ -1,0 +1,38 @@
+[
+    {
+        "merged": "C:\\Users\\Sylvain\\.gradle\\daemon\\8.7\\com.example.simpleac.app-debug-4:\\layout_spinner_item.xml.flat",
+        "source": "C:\\Users\\Sylvain\\.gradle\\daemon\\8.7\\com.example.simpleac.app-main-6:\\layout\\spinner_item.xml"
+    },
+    {
+        "merged": "C:\\Users\\Sylvain\\.gradle\\daemon\\8.7\\com.example.simpleac.app-debug-4:\\layout_widget_layout.xml.flat",
+        "source": "C:\\Users\\Sylvain\\.gradle\\daemon\\8.7\\com.example.simpleac.app-main-6:\\layout\\widget_layout.xml"
+    },
+    {
+        "merged": "C:\\Users\\Sylvain\\.gradle\\daemon\\8.7\\com.example.simpleac.app-debug-4:\\drawable_bg_button_off.xml.flat",
+        "source": "C:\\Users\\Sylvain\\.gradle\\daemon\\8.7\\com.example.simpleac.app-main-6:\\drawable\\bg_button_off.xml"
+    },
+    {
+        "merged": "C:\\Users\\Sylvain\\.gradle\\daemon\\8.7\\com.example.simpleac.app-debug-4:\\drawable_bg_button_on.xml.flat",
+        "source": "C:\\Users\\Sylvain\\.gradle\\daemon\\8.7\\com.example.simpleac.app-main-6:\\drawable\\bg_button_on.xml"
+    },
+    {
+        "merged": "C:\\Users\\Sylvain\\.gradle\\daemon\\8.7\\com.example.simpleac.app-debug-4:\\layout_activity_settings.xml.flat",
+        "source": "C:\\Users\\Sylvain\\.gradle\\daemon\\8.7\\com.example.simpleac.app-main-6:\\layout\\activity_settings.xml"
+    },
+    {
+        "merged": "C:\\Users\\Sylvain\\.gradle\\daemon\\8.7\\com.example.simpleac.app-debug-4:\\drawable_toggle_selector.xml.flat",
+        "source": "C:\\Users\\Sylvain\\.gradle\\daemon\\8.7\\com.example.simpleac.app-main-6:\\drawable\\toggle_selector.xml"
+    },
+    {
+        "merged": "C:\\Users\\Sylvain\\.gradle\\daemon\\8.7\\com.example.simpleac.app-debug-4:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\Sylvain\\.gradle\\daemon\\8.7\\com.example.simpleac.app-main-6:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\Sylvain\\.gradle\\daemon\\8.7\\com.example.simpleac.app-debug-4:\\xml_widget_info.xml.flat",
+        "source": "C:\\Users\\Sylvain\\.gradle\\daemon\\8.7\\com.example.simpleac.app-main-6:\\xml\\widget_info.xml"
+    },
+    {
+        "merged": "com.example.simpleac.app-debug-4:/layout_activity_settings.xml.flat",
+        "source": "com.example.simpleac.app-main-6:/layout/activity_settings.xml"
+    }
+]

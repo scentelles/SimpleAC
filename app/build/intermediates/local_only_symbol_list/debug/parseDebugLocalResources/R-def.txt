@@ -1,0 +1,26 @@
+R_DEF: Internal format may change without notice
+local
+color black
+color white
+drawable bg_button_off
+drawable bg_button_on
+drawable toggle_selector
+id modeSpinner
+id modelSpinner
+id saveButton
+id settingsButton
+id tempSpinner
+id testButton
+id toggleAcButton
+id widgetToggleButton
+layout activity_main
+layout activity_settings
+layout spinner_item
+layout widget_layout
+string app_name
+string mode_label
+string save
+string settings_title
+string temp_label
+style Theme.SimpleAC
+xml widget_info

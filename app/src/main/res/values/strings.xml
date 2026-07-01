@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">SimpleAC</string>
+    <string name="settings_title">Settings</string>
+    <string name="save">Save</string>
+    <string name="mode_label">Mode:</string>
+    <string name="temp_label">Temperature:</string>
+</resources>

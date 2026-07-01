@@ -1,0 +1,119 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.simpleac"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-permission android:name="android.permission.TRANSMIT_IR" />
+11-->C:\Temp\SimpleAC\app\src\main\AndroidManifest.xml:4:5-70
+11-->C:\Temp\SimpleAC\app\src\main\AndroidManifest.xml:4:22-67
+12
+13    <uses-feature
+13-->C:\Temp\SimpleAC\app\src\main\AndroidManifest.xml:5:5-89
+14        android:name="android.hardware.consumerir"
+14-->C:\Temp\SimpleAC\app\src\main\AndroidManifest.xml:5:19-61
+15        android:required="false" />
+15-->C:\Temp\SimpleAC\app\src\main\AndroidManifest.xml:5:62-86
+16
+17    <permission
+17-->[androidx.core:core:1.9.0] C:\Users\Sylvain\.gradle\caches\transforms-4\78a09f0f5099d94e46e150f2ce3afc74\transformed\core-1.9.0\AndroidManifest.xml:22:5-24:47
+18        android:name="com.example.simpleac.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+18-->[androidx.core:core:1.9.0] C:\Users\Sylvain\.gradle\caches\transforms-4\78a09f0f5099d94e46e150f2ce3afc74\transformed\core-1.9.0\AndroidManifest.xml:23:9-81
+19        android:protectionLevel="signature" />
+19-->[androidx.core:core:1.9.0] C:\Users\Sylvain\.gradle\caches\transforms-4\78a09f0f5099d94e46e150f2ce3afc74\transformed\core-1.9.0\AndroidManifest.xml:24:9-44
+20
+21    <uses-permission android:name="com.example.simpleac.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+21-->[androidx.core:core:1.9.0] C:\Users\Sylvain\.gradle\caches\transforms-4\78a09f0f5099d94e46e150f2ce3afc74\transformed\core-1.9.0\AndroidManifest.xml:26:5-97
+21-->[androidx.core:core:1.9.0] C:\Users\Sylvain\.gradle\caches\transforms-4\78a09f0f5099d94e46e150f2ce3afc74\transformed\core-1.9.0\AndroidManifest.xml:26:22-94
+22
+23    <application
+23-->C:\Temp\SimpleAC\app\src\main\AndroidManifest.xml:7:5-34:19
+24        android:allowBackup="true"
+24-->C:\Temp\SimpleAC\app\src\main\AndroidManifest.xml:8:9-35
+25        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+25-->[androidx.core:core:1.9.0] C:\Users\Sylvain\.gradle\caches\transforms-4\78a09f0f5099d94e46e150f2ce3afc74\transformed\core-1.9.0\AndroidManifest.xml:28:18-86
+26        android:debuggable="true"
+27        android:extractNativeLibs="false"
+28        android:label="@string/app_name"
+28-->C:\Temp\SimpleAC\app\src\main\AndroidManifest.xml:9:9-41
+29        android:supportsRtl="true"
+29-->C:\Temp\SimpleAC\app\src\main\AndroidManifest.xml:10:9-35
+30        android:testOnly="true"
+31        android:theme="@style/Theme.SimpleAC" >
+31-->C:\Temp\SimpleAC\app\src\main\AndroidManifest.xml:11:9-46
+32        <activity
+32-->C:\Temp\SimpleAC\app\src\main\AndroidManifest.xml:12:9-19:20
+33            android:name="com.example.simpleac.MainActivity"
+33-->C:\Temp\SimpleAC\app\src\main\AndroidManifest.xml:13:13-41
+34            android:exported="true" >
+34-->C:\Temp\SimpleAC\app\src\main\AndroidManifest.xml:14:13-36
+35            <intent-filter>
+35-->C:\Temp\SimpleAC\app\src\main\AndroidManifest.xml:15:13-18:29
+36                <action android:name="android.intent.action.MAIN" />
+36-->C:\Temp\SimpleAC\app\src\main\AndroidManifest.xml:16:17-69
+36-->C:\Temp\SimpleAC\app\src\main\AndroidManifest.xml:16:25-66
+37
+38                <category android:name="android.intent.category.LAUNCHER" />
+38-->C:\Temp\SimpleAC\app\src\main\AndroidManifest.xml:17:17-77
+38-->C:\Temp\SimpleAC\app\src\main\AndroidManifest.xml:17:27-74
+39            </intent-filter>
+40        </activity>
+41        <activity
+41-->C:\Temp\SimpleAC\app\src\main\AndroidManifest.xml:21:9-79
+42            android:name="com.example.simpleac.SettingsActivity"
+42-->C:\Temp\SimpleAC\app\src\main\AndroidManifest.xml:21:19-51
+43            android:exported="false" />
+43-->C:\Temp\SimpleAC\app\src\main\AndroidManifest.xml:21:52-76
+44
+45        <receiver
+45-->C:\Temp\SimpleAC\app\src\main\AndroidManifest.xml:23:9-33:20
+46            android:name="com.example.simpleac.AcWidgetProvider"
+46-->C:\Temp\SimpleAC\app\src\main\AndroidManifest.xml:24:13-45
+47            android:exported="true" >
+47-->C:\Temp\SimpleAC\app\src\main\AndroidManifest.xml:25:13-36
+48            <intent-filter>
+48-->C:\Temp\SimpleAC\app\src\main\AndroidManifest.xml:26:13-29:29
+49                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+49-->C:\Temp\SimpleAC\app\src\main\AndroidManifest.xml:27:17-84
+49-->C:\Temp\SimpleAC\app\src\main\AndroidManifest.xml:27:25-81
+50                <action android:name="com.example.simpleac.ACTION_TOGGLE_AC" />
+50-->C:\Temp\SimpleAC\app\src\main\AndroidManifest.xml:28:17-80
+50-->C:\Temp\SimpleAC\app\src\main\AndroidManifest.xml:28:25-77
+51            </intent-filter>
+52
+53            <meta-data
+53-->C:\Temp\SimpleAC\app\src\main\AndroidManifest.xml:30:13-32:55
+54                android:name="android.appwidget.provider"
+54-->C:\Temp\SimpleAC\app\src\main\AndroidManifest.xml:31:17-58
+55                android:resource="@xml/widget_info" />
+55-->C:\Temp\SimpleAC\app\src\main\AndroidManifest.xml:32:17-52
+56        </receiver>
+57
+58        <provider
+58-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Sylvain\.gradle\caches\transforms-4\4683397ac08da4ba4e6d8fe279ea387d\transformed\emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+59            android:name="androidx.startup.InitializationProvider"
+59-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Sylvain\.gradle\caches\transforms-4\4683397ac08da4ba4e6d8fe279ea387d\transformed\emoji2-1.2.0\AndroidManifest.xml:25:13-67
+60            android:authorities="com.example.simpleac.androidx-startup"
+60-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Sylvain\.gradle\caches\transforms-4\4683397ac08da4ba4e6d8fe279ea387d\transformed\emoji2-1.2.0\AndroidManifest.xml:26:13-68
+61            android:exported="false" >
+61-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Sylvain\.gradle\caches\transforms-4\4683397ac08da4ba4e6d8fe279ea387d\transformed\emoji2-1.2.0\AndroidManifest.xml:27:13-37
+62            <meta-data
+62-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Sylvain\.gradle\caches\transforms-4\4683397ac08da4ba4e6d8fe279ea387d\transformed\emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+63                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+63-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Sylvain\.gradle\caches\transforms-4\4683397ac08da4ba4e6d8fe279ea387d\transformed\emoji2-1.2.0\AndroidManifest.xml:30:17-75
+64                android:value="androidx.startup" />
+64-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Sylvain\.gradle\caches\transforms-4\4683397ac08da4ba4e6d8fe279ea387d\transformed\emoji2-1.2.0\AndroidManifest.xml:31:17-49
+65            <meta-data
+65-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\Sylvain\.gradle\caches\transforms-4\2e93b2a15372a5e32ff7bfdb48ca5ede\transformed\lifecycle-process-2.4.1\AndroidManifest.xml:31:13-33:52
+66                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+66-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\Sylvain\.gradle\caches\transforms-4\2e93b2a15372a5e32ff7bfdb48ca5ede\transformed\lifecycle-process-2.4.1\AndroidManifest.xml:32:17-78
+67                android:value="androidx.startup" />
+67-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\Sylvain\.gradle\caches\transforms-4\2e93b2a15372a5e32ff7bfdb48ca5ede\transformed\lifecycle-process-2.4.1\AndroidManifest.xml:33:17-49
+68        </provider>
+69    </application>
+70
+71</manifest>
